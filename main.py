@@ -5,6 +5,7 @@ from boy import Boy
 from grass import Grass
 
 
+
 # Game object class here
 
 
@@ -25,8 +26,10 @@ def reset_world():
     global world
     global boy
 
-    grass = Grass()
-    game_world.add_object(grass, 0)
+    grass = Grass(10)
+    game_world.add_object(grass, 2)
+    grass1 = Grass(70)
+    game_world.add_object(grass1, 0)
 
     boy = Boy()
     game_world.add_object(boy, 1)
