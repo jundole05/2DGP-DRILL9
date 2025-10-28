@@ -34,7 +34,14 @@ def reset_world():
     game_world.add_object(boy)
 
 
+def update_world():
+    game_world.update()
 
+
+def render_world():
+    clear_canvas()
+    game_world.render()
+    update_canvas()
 
 
 running = True
