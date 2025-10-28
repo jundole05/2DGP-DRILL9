@@ -11,3 +11,6 @@ def update():
 def render():
     for o in world:
         o.draw()
+
+def remove_object(o):
+    world.remove(o)
