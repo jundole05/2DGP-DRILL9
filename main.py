@@ -25,8 +25,6 @@ def reset_world():
     global world
     global boy
 
-    world = []
-
     grass = Grass()
     game_world.add_object(grass)
 

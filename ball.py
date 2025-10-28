@@ -4,7 +4,7 @@ class Ball:
 
     image = None
 
-    def __init(self, x = 400, y = 300, velocity = 1):
+    def __init__(self, x = 400, y = 300, velocity = 1):
         if not Ball.image:
             Ball.image = load_image('ball21x21.png')
         self.x, self.y, self.velocity = x, y, velocity
